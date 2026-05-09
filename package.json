@@ -1,0 +1,12 @@
+{
+  "name": "jomnikah-mobile",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "backend": "npm run dev --workspace=apps/backend",
+    "mobile": "npm run start --workspace=apps/mobile"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
